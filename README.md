@@ -106,7 +106,10 @@ An end-to-end machine learning research application designed to classify liver f
 
 **Technology Stack:** Python · Pandas · NumPy · Scikit-learn · Streamlit
 
-[![View Repository](https://img.shields.io/badge/View_Project_Repository-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dhananjaypujari/HepatoGuard)
+
+[![View Repository](https://img.shields.io/badge/View_Repository-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DhananjayPujari/HepatoGuard)
+[![Live Application](https://img.shields.io/badge/Live_Application-1D4ED8?style=for-the-badge&logo=streamlit&logoColor=white)](https://hepatoguard.streamlit.app/)
+
 
 *Developed for research and educational purposes, not clinical diagnosis.*
 
