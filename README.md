@@ -115,27 +115,26 @@ An end-to-end machine learning research application designed to classify liver f
 
 ---
 
-### 02 / Sales & Marketing Intelligence Dashboard
+### 02 / Supplement Sales Analysis
 
-**Business Performance & Marketing Analytics**
+**Business Intelligence · Sales Analytics · Customer Intelligence**
 
-![Business Intelligence](https://img.shields.io/badge/Business_Intelligence-0F172A?style=flat-square)
-![Data Analytics](https://img.shields.io/badge/Data_Analytics-1D4ED8?style=flat-square)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square)
-
-An interactive business intelligence dashboard designed to analyze sales performance, marketing effectiveness and business trends to support data-driven decision-making.
+An end-to-end Power BI project analyzing synthetic Indian
+supplement-market data to uncover product performance,
+marketing trends, geographic demand and customer behavior.
 
 **Project Highlights**
 
-- Sales performance analysis and KPI reporting.
-- Marketing channel effectiveness analysis.
-- Interactive dashboards and report navigation.
-- Business performance monitoring.
-- Data visualization and actionable business insights.
+- 20,000 data records and 9,038 unique customers.
+- Six professionally designed Power BI report pages.
+- Star-schema data modelling using Power Query and DAX.
+- Sales performance, marketing and customer segmentation analysis.
+- Detailed technical documentation and business insights.
 
-**Technology Stack:** Microsoft Power BI
+**Tech Stack:** Power BI · DAX · Power Query · CSV
 
-*Repository documentation coming soon.*
+[![View Repository](https://img.shields.io/badge/View_Repository-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DhananjayPujari/Supplement-Sales-Analysis)
+[![Explore Dashboard](https://img.shields.io/badge/Explore_Dashboard-EE6123?style=for-the-badge&logo=powerbi&logoColor=white)](https://github.com/DhananjayPujari/Supplement-Sales-Analysis#dashboard-showcase)
 
 ---
 
